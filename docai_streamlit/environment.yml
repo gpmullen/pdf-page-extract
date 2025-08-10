@@ -1,0 +1,8 @@
+name: docai_streamlit_env
+channels:
+  - snowflake
+dependencies:
+  - streamlit=1.46.1
+  - pypdf2
+  - pypdfium2=4.19.0
+  - snowflake-snowpark-python=
